@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-25T21:16:34.624Z",
+  "updatedAt": "2026-12-26T20:04:41.468Z",
   "games": {
     "heartopia": {
       "appId": "45213",
@@ -2596,6 +2596,22 @@
           "latestReviewCount": 921,
           "latestVersionScore": 8.6,
           "latestVersionReviewCount": 5250,
+          "version": "0.6.1",
+          "updateDate": "2026-11-12"
+        },
+        {
+          "date": "2026-12-27",
+          "capturedAt": "2026-12-26T20:04:41.468Z",
+          "downloadCount": 63370419,
+          "mobileDownloadCount": 62923292,
+          "pcDownloadCount": 447127,
+          "fansCount": 40358060,
+          "reviewCount": 260210,
+          "rating": 8.7,
+          "latestScore": 8.8,
+          "latestReviewCount": 951,
+          "latestVersionScore": 8.6,
+          "latestVersionReviewCount": 5518,
           "version": "0.6.1",
           "updateDate": "2026-11-12"
         }
@@ -5194,6 +5210,22 @@
           "latestReviewCount": 28,
           "latestVersionScore": 6.1,
           "latestVersionReviewCount": 348,
+          "version": "17.0.0",
+          "updateDate": "2026-12-25"
+        },
+        {
+          "date": "2026-12-27",
+          "capturedAt": "2026-12-26T20:04:41.468Z",
+          "downloadCount": 6790171,
+          "mobileDownloadCount": 5581715,
+          "pcDownloadCount": 1208456,
+          "fansCount": 3919988,
+          "reviewCount": 26714,
+          "rating": 7.4,
+          "latestScore": 5.7,
+          "latestReviewCount": 27,
+          "latestVersionScore": 6.1,
+          "latestVersionReviewCount": 350,
           "version": "17.0.0",
           "updateDate": "2026-12-25"
         }
